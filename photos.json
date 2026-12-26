@@ -1062,19 +1062,13 @@
    ]
   },
   {
-   "slug": "misc",
-   "title": "misc",
+   "slug": "17",
+   "title": "17",
    "text": "sample text \u2014 layla to write",
    "cover": "img/DSC01264.JPG",
    "photos": [
     "img/ADSC03652.jpeg",
     "img/ADSC03924.jpeg",
-    "img/ADSC04044.jpeg",
-    "img/ADSC04063.jpeg",
-    "img/ADSC04355.jpeg",
-    "img/ADSC04377.jpeg",
-    "img/BDSC02921.jpeg",
-    "img/DSC01180.JPG",
     "img/DSC01264.JPG"
    ]
   },
@@ -1087,6 +1081,15 @@
     "img/DSC01219.JPG",
     "img/DSC01223.JPG",
     "img/DSC01252.JPG"
+   ]
+  },
+  {
+   "slug": "20",
+   "title": "20",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC01180.JPG",
+   "photos": [
+    "img/DSC01180.JPG"
    ]
   },
   {
@@ -1122,6 +1125,16 @@
     "img/DSC00574.JPG",
     "img/DSC00639.JPG",
     "img/DSC00665.JPG"
+   ]
+  },
+  {
+   "slug": "19",
+   "title": "19",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC02921.jpeg",
+   "photos": [
+    "img/ADSC04377.jpeg",
+    "img/BDSC02921.jpeg"
    ]
   },
   {
@@ -1162,6 +1175,7 @@
    "text": "sample text \u2014 layla to write",
    "cover": "img/BDSC01816.jpeg",
    "photos": [
+    "img/ADSC04044.jpeg",
     "img/BDSC01377.jpeg",
     "img/BDSC01469.jpeg",
     "img/BDSC01521.jpeg",
@@ -1218,6 +1232,16 @@
     "img/ADSC05032.jpeg",
     "img/ADSC05039.jpeg",
     "img/ADSC05069.jpeg"
+   ]
+  },
+  {
+   "slug": "18",
+   "title": "18",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC04355.jpeg",
+   "photos": [
+    "img/ADSC04063.jpeg",
+    "img/ADSC04355.jpeg"
    ]
   },
   {
