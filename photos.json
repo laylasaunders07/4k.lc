@@ -1020,221 +1020,221 @@
  ],
  "collections": [
   {
-   "slug": "1",
-   "title": "1",
+   "slug": "16",
+   "title": "16",
    "text": "sample text \u2014 layla to write",
    "cover": "img/DSC02043.JPG",
    "photos": [
-    "img/DSC02043.JPG",
-    "img/DSC02003.JPG",
-    "img/DSC01979.JPG",
     "img/DSC01932.JPG",
-    "img/DSC01738.JPG",
-    "img/DSC01735.JPG",
-    "img/DSC01729.JPG",
-    "img/DSC01721.JPG",
-    "img/DSC01709.JPG"
-   ]
-  },
-  {
-   "slug": "misc",
-   "title": "misc",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/DSC01707.JPG",
-   "photos": [
-    "img/DSC01707.JPG",
-    "img/DSC01693.JPG",
-    "img/DSC01608.JPG",
-    "img/DSC01606.JPG",
-    "img/DSC01419.JPG",
-    "img/DSC01396.JPG",
-    "img/BDSC01521.jpeg",
-    "img/BDSC00608.jpeg",
-    "img/ADSC05039.jpeg"
-   ]
-  },
-  {
-   "slug": "2",
-   "title": "2",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/DSC01378.JPG",
-   "photos": [
-    "img/DSC01378.JPG",
-    "img/DSC01359.JPG",
-    "img/DSC01311.JPG",
-    "img/DSC01264.JPG",
-    "img/DSC01252.JPG"
-   ]
-  },
-  {
-   "slug": "3",
-   "title": "3",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/DSC01223.JPG",
-   "photos": [
-    "img/DSC01223.JPG",
-    "img/DSC01219.JPG",
-    "img/DSC01180.JPG"
-   ]
-  },
-  {
-   "slug": "4",
-   "title": "4",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/DSC01074.JPG",
-   "photos": [
-    "img/DSC01074.JPG",
-    "img/DSC01037.JPG",
-    "img/DSC00829.JPG",
-    "img/DSC00814.JPG",
-    "img/DSC00762.JPG",
-    "img/DSC00665.JPG"
-   ]
-  },
-  {
-   "slug": "5",
-   "title": "5",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/DSC00639.JPG",
-   "photos": [
-    "img/DSC00639.JPG",
-    "img/DSC00574.JPG",
-    "img/DSC00439.JPG"
-   ]
-  },
-  {
-   "slug": "6",
-   "title": "6",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/DSC00416.JPG",
-   "photos": [
-    "img/DSC00416.JPG",
-    "img/DSC00394.JPG",
-    "img/BDSC02921.jpeg",
-    "img/BDSC02766.jpeg",
-    "img/BDSC02755.jpeg",
-    "img/BDSC02702.jpeg",
-    "img/BDSC02556.jpeg"
-   ]
-  },
-  {
-   "slug": "7",
-   "title": "7",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC02489.jpeg",
-   "photos": [
-    "img/BDSC02489.jpeg",
-    "img/BDSC02358.jpeg"
-   ]
-  },
-  {
-   "slug": "8",
-   "title": "8",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC02252.jpeg",
-   "photos": [
-    "img/BDSC02252.jpeg",
-    "img/BDSC02186.jpeg"
-   ]
-  },
-  {
-   "slug": "9",
-   "title": "9",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC01816.jpeg",
-   "photos": [
-    "img/BDSC01816.jpeg",
-    "img/BDSC01755.jpeg",
-    "img/BDSC01713.jpeg",
-    "img/BDSC01643.jpeg"
-   ]
-  },
-  {
-   "slug": "10",
-   "title": "10",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC01469.jpeg",
-   "photos": [
-    "img/BDSC01469.jpeg",
-    "img/BDSC01377.jpeg",
-    "img/BDSC01252.jpeg",
-    "img/BDSC01196.jpeg",
-    "img/BDSC00954.jpeg",
-    "img/BDSC00864.jpg"
-   ]
-  },
-  {
-   "slug": "11",
-   "title": "11",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC00864.jpeg",
-   "photos": [
-    "img/BDSC00864.jpeg",
-    "img/BDSC00739.jpg",
-    "img/BDSC00739.jpeg"
-   ]
-  },
-  {
-   "slug": "12",
-   "title": "12",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC00733.jpg",
-   "photos": [
-    "img/BDSC00733.jpg",
-    "img/BDSC00733.jpeg"
-   ]
-  },
-  {
-   "slug": "13",
-   "title": "13",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC00541.jpeg",
-   "photos": [
-    "img/BDSC00541.jpeg",
-    "img/BDSC00503.jpeg",
-    "img/ADSC05069.jpeg"
+    "img/DSC01979.JPG",
+    "img/DSC02003.JPG",
+    "img/DSC02043.JPG"
    ]
   },
   {
    "slug": "14",
    "title": "14",
    "text": "sample text \u2014 layla to write",
-   "cover": "img/ADSC05032.jpeg",
+   "cover": "img/DSC01738.JPG",
    "photos": [
-    "img/ADSC05032.jpeg",
-    "img/ADSC05004.jpeg",
-    "img/ADSC04063.jpeg",
-    "img/ADSC04044.jpeg",
-    "img/ADSC03924.jpeg",
-    "img/ADSC03652.jpeg",
-    "img/ADSC03293.jpeg",
-    "img/ADSC03139.jpeg",
-    "img/ADSC03095.jpeg",
-    "img/ADSC03091.jpeg",
-    "img/ADSC03071.jpeg"
+    "img/DSC01311.JPG",
+    "img/DSC01359.JPG",
+    "img/DSC01606.JPG",
+    "img/DSC01608.JPG",
+    "img/DSC01693.JPG",
+    "img/DSC01707.JPG",
+    "img/DSC01709.JPG",
+    "img/DSC01721.JPG",
+    "img/DSC01729.JPG",
+    "img/DSC01735.JPG",
+    "img/DSC01738.JPG"
    ]
   },
   {
    "slug": "15",
    "title": "15",
    "text": "sample text \u2014 layla to write",
-   "cover": "img/ADSC04953.jpeg",
+   "cover": "img/DSC01419.JPG",
    "photos": [
-    "img/ADSC04953.jpeg",
-    "img/ADSC04377.jpeg",
-    "img/ADSC04355.jpeg"
+    "img/DSC01378.JPG",
+    "img/DSC01396.JPG",
+    "img/DSC01419.JPG"
    ]
   },
   {
-   "slug": "16",
-   "title": "16",
+   "slug": "misc",
+   "title": "misc",
    "text": "sample text \u2014 layla to write",
-   "cover": "img/ADSC03068.jpeg",
+   "cover": "img/DSC01264.JPG",
    "photos": [
-    "img/ADSC03068.jpeg",
-    "img/ADSC03064.jpeg",
+    "img/ADSC03652.jpeg",
+    "img/ADSC03924.jpeg",
+    "img/ADSC04044.jpeg",
+    "img/ADSC04063.jpeg",
+    "img/ADSC04355.jpeg",
+    "img/ADSC04377.jpeg",
+    "img/BDSC02921.jpeg",
+    "img/DSC01180.JPG",
+    "img/DSC01264.JPG"
+   ]
+  },
+  {
+   "slug": "13",
+   "title": "13",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC01252.JPG",
+   "photos": [
+    "img/DSC01219.JPG",
+    "img/DSC01223.JPG",
+    "img/DSC01252.JPG"
+   ]
+  },
+  {
+   "slug": "12",
+   "title": "12",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC01074.JPG",
+   "photos": [
+    "img/DSC01037.JPG",
+    "img/DSC01074.JPG"
+   ]
+  },
+  {
+   "slug": "11",
+   "title": "11",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC00829.JPG",
+   "photos": [
+    "img/DSC00762.JPG",
+    "img/DSC00814.JPG",
+    "img/DSC00829.JPG"
+   ]
+  },
+  {
+   "slug": "10",
+   "title": "10",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC00665.JPG",
+   "photos": [
+    "img/DSC00394.JPG",
+    "img/DSC00416.JPG",
+    "img/DSC00439.JPG",
+    "img/DSC00574.JPG",
+    "img/DSC00639.JPG",
+    "img/DSC00665.JPG"
+   ]
+  },
+  {
+   "slug": "9",
+   "title": "9",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC02766.jpeg",
+   "photos": [
+    "img/BDSC02556.jpeg",
+    "img/BDSC02702.jpeg",
+    "img/BDSC02755.jpeg",
+    "img/BDSC02766.jpeg"
+   ]
+  },
+  {
+   "slug": "8",
+   "title": "8",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC02489.jpeg",
+   "photos": [
+    "img/BDSC02358.jpeg",
+    "img/BDSC02489.jpeg"
+   ]
+  },
+  {
+   "slug": "7",
+   "title": "7",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC02252.jpeg",
+   "photos": [
+    "img/BDSC02186.jpeg",
+    "img/BDSC02252.jpeg"
+   ]
+  },
+  {
+   "slug": "6",
+   "title": "6",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC01816.jpeg",
+   "photos": [
+    "img/BDSC01377.jpeg",
+    "img/BDSC01469.jpeg",
+    "img/BDSC01521.jpeg",
+    "img/BDSC01643.jpeg",
+    "img/BDSC01713.jpeg",
+    "img/BDSC01755.jpeg",
+    "img/BDSC01816.jpeg"
+   ]
+  },
+  {
+   "slug": "5",
+   "title": "5",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC01252.jpeg",
+   "photos": [
+    "img/BDSC00954.jpeg",
+    "img/BDSC01196.jpeg",
+    "img/BDSC01252.jpeg"
+   ]
+  },
+  {
+   "slug": "4",
+   "title": "4",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC00864.jpg",
+   "photos": [
+    "img/BDSC00733.jpeg",
+    "img/BDSC00733.jpg",
+    "img/BDSC00739.jpeg",
+    "img/BDSC00739.jpg",
+    "img/BDSC00864.jpeg",
+    "img/BDSC00864.jpg"
+   ]
+  },
+  {
+   "slug": "3",
+   "title": "3",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC00608.jpeg",
+   "photos": [
+    "img/BDSC00503.jpeg",
+    "img/BDSC00541.jpeg",
+    "img/BDSC00608.jpeg"
+   ]
+  },
+  {
+   "slug": "2",
+   "title": "2",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC05069.jpeg",
+   "photos": [
+    "img/ADSC04953.jpeg",
+    "img/ADSC05004.jpeg",
+    "img/ADSC05032.jpeg",
+    "img/ADSC05039.jpeg",
+    "img/ADSC05069.jpeg"
+   ]
+  },
+  {
+   "slug": "1",
+   "title": "1",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC03293.jpeg",
+   "photos": [
+    "img/ADSC03034.jpeg",
     "img/ADSC03036.jpeg",
-    "img/ADSC03034.jpeg"
+    "img/ADSC03064.jpeg",
+    "img/ADSC03068.jpeg",
+    "img/ADSC03071.jpeg",
+    "img/ADSC03091.jpeg",
+    "img/ADSC03095.jpeg",
+    "img/ADSC03139.jpeg",
+    "img/ADSC03293.jpeg"
    ]
   }
  ]

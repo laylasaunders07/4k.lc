@@ -84,6 +84,13 @@ a { color: inherit; }
     margin: 8px 0 16px;
 }
 .filter-group { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.tags-group {
+    max-height: 32px;
+    overflow: hidden;
+    flex: 1 1 200px;
+}
+.tags-group.expanded { max-height: none; }
+.expand-tags { border-style: dashed; }
 .chip {
     font: inherit;
     font-size: 0.9em;

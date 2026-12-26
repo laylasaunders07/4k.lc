@@ -19,6 +19,7 @@
 const SITE = "https://4k.lc";
 let DATA = { photos: [], collections: [] };
 let filters = { medium: "all", tags: new Set() };
+let tagsExpanded = false;
 
 const weserv = (file, w) =>
   "https://images.weserv.nl/?url=" + encodeURIComponent(SITE + "/" + file) + "&w=" + w + "&output=webp";
@@ -50,12 +51,27 @@ function filterBarHTML(photos) {
       ${["all", "film", "digital"].map(m =>
         `<button class="chip ${filters.medium === m ? "active" : ""}" data-medium="${m}">${m}</button>`).join("")}
     </span>
-    ${tags.length ? `<span class="filter-group">${tags.map(t =>
-        `<button class="chip ${filters.tags.has(t) ? "active" : ""}" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</span>` : ""}
+    ${tags.length ? `<span class="filter-group tags-group ${tagsExpanded ? "expanded" : ""}" id="tags-group">${tags.map(t =>
+        `<button class="chip ${filters.tags.has(t) ? "active" : ""}" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</span>
+      <button class="chip expand-tags" id="expand-tags" hidden>${tagsExpanded ? "fewer tags ▴" : "more tags ▾"}</button>` : ""}
   </div>`;
 }
 
+function bindTagsExpand() {
+  const group = document.getElementById("tags-group");
+  const btn = document.getElementById("expand-tags");
+  if (!group || !btn) return;
+  // show the button only if tags overflow one line
+  if (group.scrollHeight > group.clientHeight + 4) btn.hidden = false;
+  btn.onclick = () => {
+    tagsExpanded = group.classList.toggle("expanded");
+    const expanded = tagsExpanded;
+    btn.textContent = expanded ? "fewer tags ▴" : "more tags ▾";
+  };
+}
+
 function bindFilters(rerender) {
+  bindTagsExpand();
   document.querySelectorAll("[data-medium]").forEach(b => b.onclick = () => { filters.medium = b.dataset.medium; rerender(); });
   document.querySelectorAll("[data-tag]").forEach(b => b.onclick = () => {
     filters.tags.has(b.dataset.tag) ? filters.tags.delete(b.dataset.tag) : filters.tags.add(b.dataset.tag);
