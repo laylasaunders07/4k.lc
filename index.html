@@ -1,66 +1,138 @@
----
----
-<!-- Layla Saunders, 18/03/2026 -->
-<!-- © wtfpl (www.wtfpl.net) -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="/style.css" />
-	<title>Photography - Layla</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/style.css" />
+<title>Photography - Layla</title>
 </head>
 <body>
-<main>
-        <h1>
-            photos!
-        </h1>
-        <p><i><span id="counter">loading</span> hits, last updated: 18th march 2026, <b>still niche</b></i></p>
-        <br><br><br><br>
-        <h2>
-            this is my photo website where i put photos
-        </h2>
-        <p>
-            <i>for more about me go to 
-                <b><a href="https://layla.lol">layla.lol</a></b> 
-                & for my other sites go to 
-                <b><a href="https://laylasaunders.co.uk">laylasaunders.co.uk</a></b> 
-                <3</i><br><br>
-            enjoy the photos! its possible this might not stay very up to date as i famously take a long time 
-            to choose and edit photos to send to people, unfortunately this website is no different!<br><br>
-            <i><b>"what am i without you?<br>yourself."</b><br>
-            -c!tommy & c!tubbo, 2021</i><br><br>
-        </p>
-        <div class="gallery" id="gallery">
-			{% assign photos = site.static_files 
-				| where_exp:"file","file.path contains '/img/'" 
-				| sort: "name" 
-				| reverse %}
-			{% for photo in photos %}
-				{% assign full_url = site.url | append: photo.path %}
-				<img src="https://images.weserv.nl/?url={{ full_url | url_encode }}&w=800&output=webp" 
-					alt="Photo" 
-					loading="lazy" 
-					class="gallery">
-			{% endfor %}
-		</div>
-
-        <br><br><br>
-        made by layla, viewed by you. © 2026 
-        <a href="http://www.wtfpl.net/">wtfpl</a><br>
-        thanks for stopping by, and keep ts niche <3
+<main id="app">
+  <h1>photos!</h1>
+  <p><i><span id="counter">loading</span> hits, <b>still niche</b></i></p>
+  <div id="view"></div>
+  <br><br>
+  made by layla, viewed by you. © 2026 <a href="http://www.wtfpl.net/">wtfpl</a><br>
+  thanks for stopping by, and keep ts niche &lt;3
 </main>
-</body>
 <script>
+const SITE = "https://4k.lc";
+let DATA = { photos: [], collections: [] };
+let filters = { medium: "all", tags: new Set() };
+
+const weserv = (file, w) =>
+  "https://images.weserv.nl/?url=" + encodeURIComponent(SITE + "/" + file) + "&w=" + w + "&output=webp";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function photoHTML(p) {
+  return `<figure class="photo">
+    <a href="${weserv(p.file, 2000)}" target="_blank" rel="noopener">
+      <img src="${weserv(p.file, 800)}"
+           srcset="${weserv(p.file, 400)} 400w, ${weserv(p.file, 800)} 800w, ${weserv(p.file, 1200)} 1200w"
+           sizes="(max-width: 640px) 100vw, 600px"
+           alt="${esc(p.caption || "Photo")}" loading="lazy">
+    </a>
+    ${p.caption ? `<figcaption>${esc(p.caption)}</figcaption>` : ""}
+  </figure>`;
+}
+
+function applyFilters(photos) {
+  return photos.filter(p =>
+    (filters.medium === "all" || p.medium === filters.medium) &&
+    [...filters.tags].every(t => (p.tags || []).includes(t)));
+}
+
+function filterBarHTML(photos) {
+  const tags = [...new Set(photos.flatMap(p => p.tags || []))].sort();
+  return `<div class="filters">
+    <span class="filter-group">
+      ${["all", "film", "digital"].map(m =>
+        `<button class="chip ${filters.medium === m ? "active" : ""}" data-medium="${m}">${m}</button>`).join("")}
+    </span>
+    ${tags.length ? `<span class="filter-group">${tags.map(t =>
+        `<button class="chip ${filters.tags.has(t) ? "active" : ""}" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</span>` : ""}
+  </div>`;
+}
+
+function bindFilters(rerender) {
+  document.querySelectorAll("[data-medium]").forEach(b => b.onclick = () => { filters.medium = b.dataset.medium; rerender(); });
+  document.querySelectorAll("[data-tag]").forEach(b => b.onclick = () => {
+    filters.tags.has(b.dataset.tag) ? filters.tags.delete(b.dataset.tag) : filters.tags.add(b.dataset.tag);
+    rerender();
+  });
+}
+
+function collectionCard(c, wide) {
+  const cover = c.cover || (c.photos && c.photos[0]);
+  return `<a class="collection-card ${wide ? "wide" : ""}" href="#/collection/${esc(c.slug)}">
+    ${cover ? `<img src="${weserv(cover, wide ? 1200 : 600)}" alt="${esc(c.title)}" loading="lazy">` : ""}
+    <span class="collection-title">${esc(c.title)}</span>
+    <span class="collection-count">${(c.photos || []).length} photos</span>
+  </a>`;
+}
+
+function renderHome() {
+  const photos = [...DATA.photos].sort((a, b) => b.seq - a.seq);
+  const shown = applyFilters(photos);
+  document.getElementById("view").innerHTML = `
+    <p><i>for more about me go to <b><a href="https://layla.lol">layla.lol</a></b>
+    &amp; for my other sites go to <b><a href="https://laylasaunders.co.uk">laylasaunders.co.uk</a></b> &lt;3</i><br><br>
+    enjoy the photos! its possible this might not stay very up to date as i famously take a long time
+    to choose and edit photos to send to people, unfortunately this website is no different!<br><br>
+    <i><b>"what am i without you?<br>yourself."</b><br>-c!tommy &amp; c!tubbo, 2021</i></p>
+    ${DATA.collections.length ? `
+      <h2><a class="section-link" href="#/collections">collections &gt;</a></h2>
+      <div class="collections-scroll">${DATA.collections.map(c => collectionCard(c, false)).join("")}</div>` : ""}
+    <div class="all-head"><h2>all</h2>${filterBarHTML(photos)}</div>
+    <div class="gallery">${shown.map(photoHTML).join("") || "<p>no photos match those filters</p>"}</div>`;
+  bindFilters(renderHome);
+}
+
+function renderCollections() {
+  document.getElementById("view").innerHTML = `
+    <p><a href="#/">&lt; home</a></p>
+    <h2>collections</h2>
+    <div class="collections-list">${DATA.collections.map(c => collectionCard(c, true)).join("") || "<p>no collections yet</p>"}</div>`;
+}
+
+function renderCollection(slug) {
+  const c = DATA.collections.find(x => x.slug === slug);
+  if (!c) { location.hash = "#/collections"; return; }
+  const byFile = Object.fromEntries(DATA.photos.map(p => [p.file, p]));
+  const photos = (c.photos || []).map(f => byFile[f]).filter(Boolean);
+  const shown = applyFilters(photos);
+  document.getElementById("view").innerHTML = `
+    <p><a href="#/collections">&lt; collections</a></p>
+    <h2>${esc(c.title)}</h2>
+    ${c.text ? `<p>${esc(c.text)}</p>` : ""}
+    ${filterBarHTML(photos)}
+    <div class="gallery">${shown.map(photoHTML).join("") || "<p>no photos match those filters</p>"}</div>`;
+  bindFilters(() => renderCollection(slug));
+}
+
+function route() {
+  filters = { medium: "all", tags: new Set() };
+  const hash = location.hash || "#/";
+  if (hash === "#/" || hash === "#") renderHome();
+  else if (hash === "#/collections") renderCollections();
+  else if (hash.startsWith("#/collection/")) renderCollection(decodeURIComponent(hash.slice(13)));
+  else renderHome();
+  window.scrollTo(0, 0);
+}
+
+fetch("/photos.json").then(r => r.json()).then(d => {
+  DATA = d;
+  window.addEventListener("hashchange", route);
+  route();
+}).catch(() => {
+  document.getElementById("view").innerHTML = "<p>couldn't load photos :(</p>";
+});
+
 fetch("https://counter.silly-7f7.workers.dev/increment/4k.lc")
-    .then(res => res.json())
-    .then(data => {
-    document.getElementById("counter").textContent = data.count;
-    })
-    .catch(err => {
-    console.error(err);
-    document.getElementById("counter").textContent = "—";
-    });
+  .then(r => r.json())
+  .then(d => document.getElementById("counter").textContent = d.count)
+  .catch(() => document.getElementById("counter").textContent = "—");
 </script>
+</body>
 </html>
