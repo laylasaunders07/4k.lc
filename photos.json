@@ -5,7 +5,11 @@
    "seq": 8200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "beach",
+    "sea",
+    "dusk"
+   ],
    "caption": "",
    "date": null
   },
@@ -14,7 +18,10 @@
    "seq": 8100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sea",
+    "beach"
+   ],
    "caption": "",
    "date": null
   },
@@ -23,7 +30,12 @@
    "seq": 8000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "beach",
+    "sea",
+    "dusk",
+    "people"
+   ],
    "caption": "",
    "date": null
   },
@@ -32,7 +44,11 @@
    "seq": 7900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sky",
+    "dusk",
+    "sea"
+   ],
    "caption": "",
    "date": null
   },
@@ -41,7 +57,10 @@
    "seq": 7800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "squirrel",
+    "wildlife"
+   ],
    "caption": "",
    "date": null
   },
@@ -50,7 +69,10 @@
    "seq": 7700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "squirrel",
+    "wildlife"
+   ],
    "caption": "",
    "date": null
   },
@@ -59,7 +81,11 @@
    "seq": 7600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "squirrel",
+    "wildlife",
+    "trees"
+   ],
    "caption": "",
    "date": null
   },
@@ -68,7 +94,11 @@
    "seq": 7500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "squirrel",
+    "pigeon",
+    "wildlife"
+   ],
    "caption": "",
    "date": null
   },
@@ -77,7 +107,10 @@
    "seq": 7400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "robin",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -86,7 +119,9 @@
    "seq": 7300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -95,7 +130,9 @@
    "seq": 7200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -104,7 +141,10 @@
    "seq": 7100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "squirrel",
+    "wildlife"
+   ],
    "caption": "",
    "date": null
   },
@@ -113,7 +153,10 @@
    "seq": 7000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "robin",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -122,7 +165,11 @@
    "seq": 6900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "city",
+    "river",
+    "architecture"
+   ],
    "caption": "",
    "date": null
   },
@@ -131,7 +178,12 @@
    "seq": 6800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "city",
+    "river",
+    "architecture",
+    "bridge"
+   ],
    "caption": "",
    "date": null
   },
@@ -140,7 +192,11 @@
    "seq": 6700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "city",
+    "night",
+    "station"
+   ],
    "caption": "",
    "date": null
   },
@@ -149,7 +205,10 @@
    "seq": 6600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "trees",
+    "park"
+   ],
    "caption": "",
    "date": null
   },
@@ -158,7 +217,10 @@
    "seq": 6500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "robin",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -167,7 +229,9 @@
    "seq": 6400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "cat"
+   ],
    "caption": "",
    "date": null
   },
@@ -176,7 +240,10 @@
    "seq": 6300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sunset",
+    "sky"
+   ],
    "caption": "",
    "date": null
   },
@@ -185,7 +252,11 @@
    "seq": 6200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sunset",
+    "sky",
+    "trees"
+   ],
    "caption": "",
    "date": null
   },
@@ -194,7 +265,11 @@
    "seq": 6100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sunset",
+    "sky",
+    "trees"
+   ],
    "caption": "",
    "date": null
   },
@@ -203,7 +278,10 @@
    "seq": 6000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "cat",
+    "indoors"
+   ],
    "caption": "",
    "date": null
   },
@@ -212,7 +290,12 @@
    "seq": 5900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "city",
+    "night",
+    "river",
+    "architecture"
+   ],
    "caption": "",
    "date": null
   },
@@ -221,7 +304,11 @@
    "seq": 5800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "night",
+    "architecture",
+    "lights"
+   ],
    "caption": "",
    "date": null
   },
@@ -230,7 +317,11 @@
    "seq": 5700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "snow",
+    "winter",
+    "river"
+   ],
    "caption": "",
    "date": null
   },
@@ -239,7 +330,11 @@
    "seq": 5600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "snow",
+    "winter",
+    "river"
+   ],
    "caption": "",
    "date": null
   },
@@ -248,7 +343,10 @@
    "seq": 5500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "night",
+    "lights"
+   ],
    "caption": "",
    "date": null
   },
@@ -257,7 +355,10 @@
    "seq": 5400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "flowers",
+    "snowdrops"
+   ],
    "caption": "",
    "date": null
   },
@@ -266,7 +367,11 @@
    "seq": 5300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "duck",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -275,7 +380,11 @@
    "seq": 5200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "duck",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -284,7 +393,11 @@
    "seq": 5100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "duck",
+    "birds",
+    "river"
+   ],
    "caption": "",
    "date": null
   },
@@ -293,7 +406,10 @@
    "seq": 5000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "river",
+    "trees"
+   ],
    "caption": "",
    "date": null
   },
@@ -302,7 +418,11 @@
    "seq": 4900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "duck",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -311,7 +431,9 @@
    "seq": 4800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog"
+   ],
    "caption": "",
    "date": null
   },
@@ -320,7 +442,10 @@
    "seq": 4700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "beach",
+    "architecture"
+   ],
    "caption": "",
    "date": null
   },
@@ -329,7 +454,10 @@
    "seq": 4600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sea",
+    "coast"
+   ],
    "caption": "",
    "date": null
   },
@@ -338,7 +466,10 @@
    "seq": 4500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "town",
+    "landscape"
+   ],
    "caption": "",
    "date": null
   },
@@ -347,7 +478,10 @@
    "seq": 4400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "horses",
+    "field"
+   ],
    "caption": "",
    "date": null
   },
@@ -356,7 +490,11 @@
    "seq": 4300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "windmill",
+    "sky",
+    "sun"
+   ],
    "caption": "",
    "date": null
   },
@@ -365,7 +503,11 @@
    "seq": 4200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "window",
+    "indoors",
+    "architecture"
+   ],
    "caption": "",
    "date": null
   },
@@ -374,7 +516,11 @@
    "seq": 4100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "woodland",
+    "trees",
+    "path"
+   ],
    "caption": "",
    "date": null
   },
@@ -383,7 +529,11 @@
    "seq": 4000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "squirrel",
+    "wildlife",
+    "trees"
+   ],
    "caption": "",
    "date": null
   },
@@ -392,7 +542,10 @@
    "seq": 3900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -401,7 +554,9 @@
    "seq": 3800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog"
+   ],
    "caption": "",
    "date": null
   },
@@ -410,7 +565,10 @@
    "seq": 3700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -419,7 +577,10 @@
    "seq": 3600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -428,7 +589,9 @@
    "seq": 3500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "cat"
+   ],
    "caption": "",
    "date": null
   },
@@ -437,7 +600,9 @@
    "seq": 3400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "cat"
+   ],
    "caption": "",
    "date": null
   },
@@ -446,7 +611,9 @@
    "seq": 3300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog"
+   ],
    "caption": "",
    "date": null
   },
@@ -455,7 +622,10 @@
    "seq": 3200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "train",
+    "railway"
+   ],
    "caption": "",
    "date": null
   },
@@ -464,7 +634,11 @@
    "seq": 3100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "train",
+    "railway",
+    "station"
+   ],
    "caption": "",
    "date": null
   },
@@ -473,7 +647,11 @@
    "seq": 3000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "windmill",
+    "field",
+    "landscape"
+   ],
    "caption": "",
    "date": null
   },
@@ -482,7 +660,11 @@
    "seq": 2900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -491,7 +673,11 @@
    "seq": 2800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -500,7 +686,11 @@
    "seq": 2700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -509,7 +699,11 @@
    "seq": 2600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -518,7 +712,11 @@
    "seq": 2500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -527,7 +725,11 @@
    "seq": 2400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -536,7 +738,10 @@
    "seq": 2300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sunset",
+    "sea"
+   ],
    "caption": "",
    "date": null
   },
@@ -545,7 +750,11 @@
    "seq": 2200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "sunset",
+    "sea",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -554,7 +763,11 @@
    "seq": 2100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog",
+    "beach",
+    "sea"
+   ],
    "caption": "",
    "date": null
   },
@@ -563,7 +776,10 @@
    "seq": 2000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "duck",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -572,7 +788,10 @@
    "seq": 1900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "robin",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -581,7 +800,10 @@
    "seq": 1800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "robin",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -590,7 +812,10 @@
    "seq": 1700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "robin",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -599,7 +824,10 @@
    "seq": 1600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "robin",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -608,7 +836,9 @@
    "seq": 1500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog"
+   ],
    "caption": "",
    "date": null
   },
@@ -617,7 +847,9 @@
    "seq": 1400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "dog"
+   ],
    "caption": "",
    "date": null
   },
@@ -626,7 +858,9 @@
    "seq": 1300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -635,7 +869,9 @@
    "seq": 1200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -644,7 +880,11 @@
    "seq": 1100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "pigeon",
+    "birds",
+    "city"
+   ],
    "caption": "",
    "date": null
   },
@@ -653,7 +893,9 @@
    "seq": 1000,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "cat"
+   ],
    "caption": "",
    "date": null
   },
@@ -662,7 +904,11 @@
    "seq": 900,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "duck",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -671,7 +917,10 @@
    "seq": 800,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds"
+   ],
    "caption": "",
    "date": null
   },
@@ -680,7 +929,11 @@
    "seq": 700,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -689,7 +942,12 @@
    "seq": 600,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "duck",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -698,7 +956,11 @@
    "seq": 500,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -707,7 +969,12 @@
    "seq": 400,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "duck",
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -716,7 +983,11 @@
    "seq": 300,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -725,7 +996,11 @@
    "seq": 200,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   },
@@ -734,16 +1009,20 @@
    "seq": 100,
    "medium": "digital",
    "camera": null,
-   "tags": [],
+   "tags": [
+    "swan",
+    "birds",
+    "water"
+   ],
    "caption": "",
    "date": null
   }
  ],
  "collections": [
   {
-   "slug": "example",
-   "title": "example collection",
-   "text": "this is a placeholder twin made so you can see how collections look \u2014 edit or delete it in photos.json",
+   "slug": "1",
+   "title": "1",
+   "text": "sample text \u2014 layla to write",
    "cover": "img/DSC02043.JPG",
    "photos": [
     "img/DSC02043.JPG",
@@ -751,7 +1030,211 @@
     "img/DSC01979.JPG",
     "img/DSC01932.JPG",
     "img/DSC01738.JPG",
-    "img/DSC01735.JPG"
+    "img/DSC01735.JPG",
+    "img/DSC01729.JPG",
+    "img/DSC01721.JPG",
+    "img/DSC01709.JPG"
+   ]
+  },
+  {
+   "slug": "misc",
+   "title": "misc",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC01707.JPG",
+   "photos": [
+    "img/DSC01707.JPG",
+    "img/DSC01693.JPG",
+    "img/DSC01608.JPG",
+    "img/DSC01606.JPG",
+    "img/DSC01419.JPG",
+    "img/DSC01396.JPG",
+    "img/BDSC01521.jpeg",
+    "img/BDSC00608.jpeg",
+    "img/ADSC05039.jpeg"
+   ]
+  },
+  {
+   "slug": "2",
+   "title": "2",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC01378.JPG",
+   "photos": [
+    "img/DSC01378.JPG",
+    "img/DSC01359.JPG",
+    "img/DSC01311.JPG",
+    "img/DSC01264.JPG",
+    "img/DSC01252.JPG"
+   ]
+  },
+  {
+   "slug": "3",
+   "title": "3",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC01223.JPG",
+   "photos": [
+    "img/DSC01223.JPG",
+    "img/DSC01219.JPG",
+    "img/DSC01180.JPG"
+   ]
+  },
+  {
+   "slug": "4",
+   "title": "4",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC01074.JPG",
+   "photos": [
+    "img/DSC01074.JPG",
+    "img/DSC01037.JPG",
+    "img/DSC00829.JPG",
+    "img/DSC00814.JPG",
+    "img/DSC00762.JPG",
+    "img/DSC00665.JPG"
+   ]
+  },
+  {
+   "slug": "5",
+   "title": "5",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC00639.JPG",
+   "photos": [
+    "img/DSC00639.JPG",
+    "img/DSC00574.JPG",
+    "img/DSC00439.JPG"
+   ]
+  },
+  {
+   "slug": "6",
+   "title": "6",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/DSC00416.JPG",
+   "photos": [
+    "img/DSC00416.JPG",
+    "img/DSC00394.JPG",
+    "img/BDSC02921.jpeg",
+    "img/BDSC02766.jpeg",
+    "img/BDSC02755.jpeg",
+    "img/BDSC02702.jpeg",
+    "img/BDSC02556.jpeg"
+   ]
+  },
+  {
+   "slug": "7",
+   "title": "7",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC02489.jpeg",
+   "photos": [
+    "img/BDSC02489.jpeg",
+    "img/BDSC02358.jpeg"
+   ]
+  },
+  {
+   "slug": "8",
+   "title": "8",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC02252.jpeg",
+   "photos": [
+    "img/BDSC02252.jpeg",
+    "img/BDSC02186.jpeg"
+   ]
+  },
+  {
+   "slug": "9",
+   "title": "9",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC01816.jpeg",
+   "photos": [
+    "img/BDSC01816.jpeg",
+    "img/BDSC01755.jpeg",
+    "img/BDSC01713.jpeg",
+    "img/BDSC01643.jpeg"
+   ]
+  },
+  {
+   "slug": "10",
+   "title": "10",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC01469.jpeg",
+   "photos": [
+    "img/BDSC01469.jpeg",
+    "img/BDSC01377.jpeg",
+    "img/BDSC01252.jpeg",
+    "img/BDSC01196.jpeg",
+    "img/BDSC00954.jpeg",
+    "img/BDSC00864.jpg"
+   ]
+  },
+  {
+   "slug": "11",
+   "title": "11",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC00864.jpeg",
+   "photos": [
+    "img/BDSC00864.jpeg",
+    "img/BDSC00739.jpg",
+    "img/BDSC00739.jpeg"
+   ]
+  },
+  {
+   "slug": "12",
+   "title": "12",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC00733.jpg",
+   "photos": [
+    "img/BDSC00733.jpg",
+    "img/BDSC00733.jpeg"
+   ]
+  },
+  {
+   "slug": "13",
+   "title": "13",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/BDSC00541.jpeg",
+   "photos": [
+    "img/BDSC00541.jpeg",
+    "img/BDSC00503.jpeg",
+    "img/ADSC05069.jpeg"
+   ]
+  },
+  {
+   "slug": "14",
+   "title": "14",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC05032.jpeg",
+   "photos": [
+    "img/ADSC05032.jpeg",
+    "img/ADSC05004.jpeg",
+    "img/ADSC04063.jpeg",
+    "img/ADSC04044.jpeg",
+    "img/ADSC03924.jpeg",
+    "img/ADSC03652.jpeg",
+    "img/ADSC03293.jpeg",
+    "img/ADSC03139.jpeg",
+    "img/ADSC03095.jpeg",
+    "img/ADSC03091.jpeg",
+    "img/ADSC03071.jpeg"
+   ]
+  },
+  {
+   "slug": "15",
+   "title": "15",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC04953.jpeg",
+   "photos": [
+    "img/ADSC04953.jpeg",
+    "img/ADSC04377.jpeg",
+    "img/ADSC04355.jpeg"
+   ]
+  },
+  {
+   "slug": "16",
+   "title": "16",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC03068.jpeg",
+   "photos": [
+    "img/ADSC03068.jpeg",
+    "img/ADSC03064.jpeg",
+    "img/ADSC03036.jpeg",
+    "img/ADSC03034.jpeg"
    ]
   }
  ]
