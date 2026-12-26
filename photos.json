@@ -1068,7 +1068,7 @@
    "cover": "img/DSC01264.JPG",
    "photos": [
     "img/ADSC03652.jpeg",
-    "img/ADSC03924.jpeg",
+    "img/DSC01180.JPG",
     "img/DSC01264.JPG"
    ]
   },
@@ -1081,15 +1081,6 @@
     "img/DSC01219.JPG",
     "img/DSC01223.JPG",
     "img/DSC01252.JPG"
-   ]
-  },
-  {
-   "slug": "20",
-   "title": "20",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/DSC01180.JPG",
-   "photos": [
-    "img/DSC01180.JPG"
    ]
   },
   {
@@ -1128,12 +1119,18 @@
    ]
   },
   {
-   "slug": "19",
-   "title": "19",
+   "slug": "6",
+   "title": "6",
    "text": "sample text \u2014 layla to write",
    "cover": "img/BDSC02921.jpeg",
    "photos": [
-    "img/ADSC04377.jpeg",
+    "img/BDSC01377.jpeg",
+    "img/BDSC01469.jpeg",
+    "img/BDSC01521.jpeg",
+    "img/BDSC01643.jpeg",
+    "img/BDSC01713.jpeg",
+    "img/BDSC01755.jpeg",
+    "img/BDSC01816.jpeg",
     "img/BDSC02921.jpeg"
    ]
   },
@@ -1167,22 +1164,6 @@
    "photos": [
     "img/BDSC02186.jpeg",
     "img/BDSC02252.jpeg"
-   ]
-  },
-  {
-   "slug": "6",
-   "title": "6",
-   "text": "sample text \u2014 layla to write",
-   "cover": "img/BDSC01816.jpeg",
-   "photos": [
-    "img/ADSC04044.jpeg",
-    "img/BDSC01377.jpeg",
-    "img/BDSC01469.jpeg",
-    "img/BDSC01521.jpeg",
-    "img/BDSC01643.jpeg",
-    "img/BDSC01713.jpeg",
-    "img/BDSC01755.jpeg",
-    "img/BDSC01816.jpeg"
    ]
   },
   {
@@ -1238,10 +1219,29 @@
    "slug": "18",
    "title": "18",
    "text": "sample text \u2014 layla to write",
-   "cover": "img/ADSC04355.jpeg",
+   "cover": "img/ADSC04377.jpeg",
    "photos": [
-    "img/ADSC04063.jpeg",
-    "img/ADSC04355.jpeg"
+    "img/ADSC04355.jpeg",
+    "img/ADSC04377.jpeg"
+   ]
+  },
+  {
+   "slug": "19",
+   "title": "19",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC04063.jpeg",
+   "photos": [
+    "img/ADSC04044.jpeg",
+    "img/ADSC04063.jpeg"
+   ]
+  },
+  {
+   "slug": "20",
+   "title": "20",
+   "text": "sample text \u2014 layla to write",
+   "cover": "img/ADSC03924.jpeg",
+   "photos": [
+    "img/ADSC03924.jpeg"
    ]
   },
   {
